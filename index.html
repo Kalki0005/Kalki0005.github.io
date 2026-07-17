@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Shetty — Builder of things people actually use</title>
+<meta name="description" content="Sai Shetty — B.Tech IT student, Mumbai. Full-stack + ML projects: NeuroCard, Blackjack Mark V, Nutkeen ERP, and more.">
+<style>
+  :root {
+    --bg: #0b0f17; --card: #121826; --border: #1f2937;
+    --text: #e5e9f0; --muted: #8b94a7; --accent: #5b8cff; --accent2: #34d399;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 90px 0 50px; }
+  .kicker { color: var(--accent); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-size: clamp(34px, 6vw, 54px); line-height: 1.1; margin: 10px 0 18px; }
+  h1 .grad { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { color: var(--muted); font-size: 18px; max-width: 640px; }
+  .links { margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 10px; text-decoration: none;
+    font-weight: 600; font-size: 14px; border: 1px solid var(--border); color: var(--text);
+    transition: all .15s ease;
+  }
+  .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  section { padding: 34px 0; }
+  h2 { font-size: 22px; margin-bottom: 20px; color: var(--text); }
+  h2 span { color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 22px; display: flex; flex-direction: column; gap: 10px;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card h3 { font-size: 17px; }
+  .card .tag { font-size: 11px; color: var(--accent2); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  .card p { color: var(--muted); font-size: 14px; flex: 1; }
+  .card .tech { font-size: 12px; color: #6b7280; }
+  .card a { color: var(--accent); text-decoration: none; font-size: 13px; font-weight: 600; }
+  .card a:hover { text-decoration: underline; }
+  .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: var(--card); border: 1px solid var(--border); border-radius: 999px;
+    padding: 6px 14px; font-size: 13px; color: var(--muted);
+  }
+  .exp { border-left: 2px solid var(--accent); padding: 4px 0 4px 20px; margin-bottom: 18px; }
+  .exp .role { font-weight: 700; }
+  .exp .org { color: var(--accent2); font-size: 14px; }
+  .exp .when { color: var(--muted); font-size: 13px; }
+  .exp p { color: var(--muted); font-size: 14px; margin-top: 6px; max-width: 700px; }
+  footer { padding: 50px 0 70px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); margin-top: 40px; }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Sai Shetty · Mumbai</div>
+  <h1>I build software that <span class="grad">real people actually use</span>.</h1>
+  <p class="sub">Final-year B.Tech IT student at Vidyalankar Institute of Technology. I've shipped an ERP
+  that a working import business runs on daily, and I build AI-driven fintech and gaming platforms end to end.</p>
+  <div class="links">
+    <a class="btn primary" href="https://github.com/Kalki0005">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/sai-shetty-93bb83304">LinkedIn</a>
+    <a class="btn" href="mailto:sai.j.shetty@gmail.com">sai.j.shetty@gmail.com</a>
+  </div>
+</header>
+
+<section>
+  <h2><span>01</span> Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="tag">AI · Fintech</div>
+      <h3>NeuroCard</h3>
+      <p>Upload your real bank statement, get the highest-earning credit card for every spending category.
+      Real reward economics (rates + monthly caps) for 50+ Indian cards, a hybrid NLP merchant classifier
+      (88.7% on unseen merchants), and a self-healing scraping pipeline.</p>
+      <div class="tech">FastAPI · React · scikit-learn · Gemini</div>
+      <a href="https://github.com/Kalki0005/NeuroCard">View code →</a>
+    </div>
+    <div class="card">
+      <div class="tag">Real-time · Gaming</div>
+      <h3>Blackjack Mark V</h3>
+      <p>Live-casino-style multiplayer blackjack: real-time rooms over WebSockets, a rules engine
+      fuzz-tested across 32,000 rounds, and a learner mode that teaches basic strategy and card counting
+      with actual probability math.</p>
+      <div class="tech">Flask-SocketIO · React · PostgreSQL · OAuth</div>
+      <a href="https://github.com/Kalki0005/blackjack-mark-v">View code →</a>
+    </div>
+    <div class="card">
+      <div class="tag">Business · Deployed</div>
+      <h3>Nutkeen ERP</h3>
+      <p>Bespoke ERP for a walnut import firm, used daily by 5+ staff: lot-based inventory across two
+      locations, payroll with incentive automation, rate calculation, and automated reconciliation.
+      Private repo (real business data) — demo on request.</p>
+      <div class="tech">Python · Pandas · CustomTkinter · MVC</div>
+      <a href="https://nutkeen.com">Company site I also built →</a>
+    </div>
+    <div class="card">
+      <div class="tag">Freelance · 3D Web</div>
+      <h3>WARO Industrial Site</h3>
+      <p>Commissioned prototype for an industrial dust-collector manufacturer — an interactive 3D model
+      of the machine, rendered right in the browser, with scroll-driven motion design.</p>
+      <div class="tech">React · TypeScript · React Three Fiber</div>
+      <a href="https://github.com/Kalki0005/waro-website">View code →</a>
+    </div>
+    <div class="card">
+      <div class="tag">ML · Finance</div>
+      <h3>Market Regime Analyzer (AWS)</h3>
+      <p>Hidden Markov Model that classifies bull/bear/sideways market regimes from live price data,
+      deployed on AWS with S3 chart persistence and DynamoDB storage.</p>
+      <div class="tech">Python · Streamlit · hmmlearn · boto3</div>
+      <a href="https://github.com/Kalki0005/hmm-stock-analyzer-aws">View code →</a>
+    </div>
+    <div class="card">
+      <div class="tag">ML · Finance</div>
+      <h3>ANFIS Stock Predictor</h3>
+      <p>Adaptive neuro-fuzzy inference system predicting short-term stock movement across 10 assets,
+      with an interactive live-data dashboard.</p>
+      <div class="tech">Python · Streamlit · yfinance</div>
+      <a href="https://github.com/Kalki0005/anfis-stock-predictor">View code →</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span>02</span> Experience</h2>
+  <div class="exp">
+    <div class="role">Business Operations & Product Development</div>
+    <div class="org">Rahitya Enterprises — walnut import & distribution</div>
+    <div class="when">Sep 2025 – Mar 2026 · Mumbai</div>
+    <p>Ran operations end-to-end (inventory, vendors, fulfillment, B2B sales, Tally accounting) and built
+    the software the business runs on: the Nutkeen ERP and nutkeen.com.</p>
+  </div>
+  <div class="exp">
+    <div class="role">Freelance Web Developer</div>
+    <div class="org">WARO — industrial equipment manufacturer</div>
+    <div class="when">2026 · Commissioned prototype</div>
+    <p>Product website with a browser-rendered interactive 3D model of the client's machine.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span>03</span> Skills</h2>
+  <div class="skills">
+    <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Flask</span>
+    <span class="chip">React</span><span class="chip">JavaScript</span><span class="chip">SQL (MySQL)</span>
+    <span class="chip">PostgreSQL</span><span class="chip">scikit-learn</span><span class="chip">Pandas</span>
+    <span class="chip">Streamlit</span><span class="chip">Tailwind CSS</span><span class="chip">WebSockets</span>
+    <span class="chip">LLM APIs & prompt engineering</span><span class="chip">AWS (S3, DynamoDB)</span>
+    <span class="chip">Git</span><span class="chip">Tally</span><span class="chip">Advanced Excel</span>
+  </div>
+</section>
+
+<footer>
+  Built by Sai Shetty · <a href="mailto:sai.j.shetty@gmail.com">sai.j.shetty@gmail.com</a> ·
+  <a href="https://github.com/Kalki0005">GitHub</a> · <a href="https://www.linkedin.com/in/sai-shetty-93bb83304">LinkedIn</a>
+</footer>
+
+</div>
+</body>
+</html>
